@@ -62,6 +62,7 @@ nav:
       - Overview: schemes/al/index.md
       - Al-1: schemes/al/al-001.md
       - Al-2: schemes/al/al-002.md
+      - Al-3: schemes/al/al-003.md
     - Si:
       - Overview: schemes/si/index.md
       - Si-1: schemes/si/si-001.md
